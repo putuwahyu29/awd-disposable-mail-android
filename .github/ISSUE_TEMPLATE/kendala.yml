@@ -1,0 +1,64 @@
+name: Laporkan kendala
+description: Laporkan masalah saat memakai Awd Disposable Mail
+title: "[Kendala] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Terima kasih sudah melapor. Isi kolom di bawah ini supaya kendalanya mudah dicek dan diperbaiki.
+        Jangan sertakan kata sandi, token, atau isi email pribadi.
+  - type: input
+    id: versi-aplikasi
+    attributes:
+      label: Versi aplikasi
+      description: Lihat di Pengaturan > Tentang, atau di nama file APK yang dipasang.
+      placeholder: Contoh v1.0.0
+    validations:
+      required: true
+  - type: input
+    id: hp-android
+    attributes:
+      label: HP dan versi Android
+      placeholder: Contoh Samsung A24, Android 14
+    validations:
+      required: true
+  - type: dropdown
+    id: langkah-macet
+    attributes:
+      label: Macet di langkah apa?
+      options:
+        - Hubungkan server / cek server aktif
+        - Masuk (login)
+        - Buat alias permanen
+        - Buat email sementara
+        - Inbox / baca email / lampiran
+        - Notifikasi email baru
+        - Cek / pasang pembaruan
+        - Lainnya
+    validations:
+      required: true
+  - type: textarea
+    id: cerita-kendala
+    attributes:
+      label: Ceritakan kendalanya
+      description: Apa yang kamu lakukan, apa yang terjadi, dan tulisan error apa yang muncul bila ada.
+      placeholder: Contoh alamat server sudah aktif, tapi tombol Lanjut tidak bisa ditekan.
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Bila ada, lampirkan screenshot. Kolom ini boleh dikosongkan. Sembunyikan alamat email pribadi bila perlu.
+      placeholder: Seret file screenshot ke kolom ini.
+    validations:
+      required: false
+  - type: checkboxes
+    id: sudah-dicoba
+    attributes:
+      label: Sudah dicoba
+      description: Centang yang sudah kamu coba.
+      options:
+        - label: Sudah pakai versi aplikasi terbaru
+        - label: Server bisa dibuka dari browser HP yang sama

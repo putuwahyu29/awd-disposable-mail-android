@@ -1,0 +1,19 @@
+name: Minta fitur
+description: Usulkan fitur baru untuk Awd Disposable Mail
+title: "[Fitur] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: kebutuhan
+    attributes:
+      label: Fitur apa yang kamu butuhkan?
+      description: Jelaskan kebutuhanmu dan masalah yang ingin diselesaikan.
+    validations:
+      required: true
+  - type: textarea
+    id: usulan
+    attributes:
+      label: Usulan cara kerjanya
+      description: Bila ada gambaran alur atau tampilan, tuliskan di sini. Boleh dikosongkan.
+    validations:
+      required: false
